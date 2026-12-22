@@ -1,0 +1,30 @@
+name: board
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: board
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the board
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsS --retry 3 -o new.txt https://digi-rush.artorikus.workers.dev/top.txt
+          head -1 new.txt | grep -qP '^\d+\t\d+$'
+          if cmp -s new.txt top.txt; then rm new.txt; exit 0; fi
+          mv new.txt top.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add top.txt
+          git commit -m "Update the board"
+          git push
+          # A push made by a workflow does not rebuild the site by itself.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
