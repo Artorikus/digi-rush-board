@@ -25,10 +25,10 @@
 2	ZygardeEXE	533
 2	Ｒｅｄ Ｒａｎｇｅｒ	528
 2	Agent Chn	527
+2	ZeZeZeztzWonder	428
 2	MetaIrish1 b29e	330
 2	Silverthepenuinempero 9579	322
 2	Vividan	310
-2	EdgeLeafPro	199
 3	Plusheen	335
 3	Vetrixgameing	239
 3	ZygardeEXE	233
@@ -54,13 +54,15 @@
 5	Zalno	929
 5	~JurassicJaws~	592
 5	Ren Amamiya-J	481
+5	ZeZeZeztzWonder	446
 5	perplexingstar	385
 5	¥Spɛctral~Nøva¥	250
 5	ZygardeEXE	219
-5	silver-chariot	208
+7	ZeZeZeztzWonder	100
 7	《Aᴍᴇᴛʜʏsᴛ》	69
 7	flashistired	61
 7	FormlessLillies	53
+7	Superking2090 dde3	15
 12	QueenCam21	27
 13	flashistired	50
 13	ChaosGOTM	48
@@ -70,6 +72,7 @@
 15	ZenstuTbolt c84b	15
 16	ZenstuTbolt c84b	29
 17	ZenstuTbolt c84b	106
+19	ZeZeZeztzWonder	112
 19	FormlessLillies	47
 19	Artorikus	37
 19	flashistired	27
