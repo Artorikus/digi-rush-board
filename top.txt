@@ -21,6 +21,7 @@
 2	Plusheen	1989
 2	Weeping Willow	1021
 2	《Aᴍᴇᴛʜʏsᴛ》	822
+2	ZygardeEXE	533
 2	¥Spɛctral~Nøva¥	198
 3	Plusheen	335
 3	Vetrixgameing	239
@@ -29,23 +30,26 @@
 3	Agent Chn	158
 3	EdgeLeafPro	138
 3	MACarroll 24f8	97
+3	~JurassicJaws~	79
 3	¥Spɛctral~Nøva¥	32
 4	Plusheen	690
 4	CocoaDrago	412
 4	Vetrixgameing	387
+4	Deimοs	205
 4	Ultimate Gundam	195
 4	ZygardeEXE	138
 4	ZenstuTbolt c84b	28
 4	LILShark_X	21
 4	RyuRazor	5
 5	Plusheen	2007
+5	Weeping Willow	1338
 5	Vetrixgameing	1183
-5	Weeping Willow	836
 5	¥Spɛctral~Nøva¥	250
 7	《Aᴍᴇᴛʜʏsᴛ》	69
 7	flashistired	61
 12	QueenCam21	27
 13	flashistired	50
+13	ChaosGOTM	48
 13	キツネオオカミ	17
 14	ZenstuTbolt c84b	91
 15	ZenstuTbolt c84b	15
