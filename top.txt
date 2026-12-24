@@ -28,7 +28,7 @@
 2	MetaIrish1 b29e	330
 2	Silverthepenuinempero 9579	322
 2	Vividan	310
-2	¥Spɛctral~Nøva¥	198
+2	EdgeLeafPro	199
 3	Plusheen	335
 3	Vetrixgameing	239
 3	ZygardeEXE	233
@@ -56,6 +56,7 @@
 5	perplexingstar	385
 5	¥Spɛctral~Nøva¥	250
 5	ZygardeEXE	219
+5	silver-chariot	208
 7	《Aᴍᴇᴛʜʏsᴛ》	69
 7	flashistired	61
 12	QueenCam21	27
