@@ -1,23 +1,37 @@
 24323	2432300
+0	¥Spɛctral~Nøva¥	49
 0	RyuRazor	37
+0	Shadow_Crøw	13
+0	ShadowMuttPup	12
 0	Artorikus	2
 0	[1] Local Player	2
+0	QueenCam21	2
 1	Weeping Willow	492
 1	Vetrixgameing	403
 1	EdgeLeafPro	358
+1	Deimοs	330
+1	Agent Chn	248
+1	Daedalus_Swaws	205
+1	ShadowyLeopard8976 d9f9	189
 1	Lunafrostsnow	139
 1	Demos1129	118
-1	Zaian_ando	54
-1	RadiTJ_Hikaru	52
-1	NotNoob_03	41
-1	ZenstuTbolt c84b	40
-1	BuggyCryptid	22
+1	leatherntleathers 271b	115
+2	¥Spɛctral~Nøva¥	198
+3	¥Spɛctral~Nøva¥	32
 4	CocoaDrago	412
 4	Vetrixgameing	387
 4	Ultimate Gundam	195
+4	ZygardeEXE	138
+4	ZenstuTbolt c84b	28
+4	RyuRazor	5
+5	¥Spɛctral~Nøva¥	250
+12	QueenCam21	27
+13	キツネオオカミ	17
 14	ZenstuTbolt c84b	91
 15	ZenstuTbolt c84b	15
+16	ZenstuTbolt c84b	29
 17	ZenstuTbolt c84b	106
 19	Artorikus	37
+19	Ultima246	18
 19	ProtoKiri	16
 23	ZenstuTbolt c84b	74
