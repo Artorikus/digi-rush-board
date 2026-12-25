@@ -67,6 +67,7 @@
 7	༒Black_Banshee༒	26
 7	Superking2090 dde3	15
 7	Stonedgamer55	3
+10	og2rp2022	14
 12	QueenCam21	27
 13	flashistired	50
 13	ChaosGOTM	48
@@ -85,4 +86,5 @@
 19	flashistired	27
 19	Ultima246	18
 19	ProtoKiri	16
+19	og2rp2022	8
 23	ZenstuTbolt c84b	74
