@@ -88,7 +88,7 @@
 17	ZenstuTbolt c84b	106
 19	ZeZeZeztzWonder	112
 19	FormlessLillies	47
-19	Aian_Kaiza	45
+19	Aian_Kaiza	47
 19	Artorikus	37
 19	flashistired	27
 19	Parisphillips2000 b424	26
@@ -96,4 +96,5 @@
 19	Ultima246	18
 19	ProtoKiri	16
 19	og2rp2022	8
+22	Aian_Kaiza	38
 23	ZenstuTbolt c84b	74
