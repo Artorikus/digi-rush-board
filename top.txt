@@ -62,13 +62,13 @@
 7	og2rp2022	104
 7	ZeZeZeztzWonder	100
 7	DigiZ	99
+7	CyberknightGx	83
 7	Deadshot375 f8a2	70
 7	《Aᴍᴇᴛʜʏsᴛ》	69
 7	flashistired	61
 7	FormlessLillies	53
+7	Aian_Kaiza	31
 7	༒Black_Banshee༒	26
-7	Superking2090 dde3	15
-7	Stonedgamer55	3
 10	og2rp2022	119
 12	og2rp2022	28
 12	QueenCam21	27
@@ -90,8 +90,9 @@
 19	FormlessLillies	47
 19	Artorikus	37
 19	flashistired	27
+19	Aian_Kaiza	21
 19	Ultima246	18
 19	ProtoKiri	16
+19	CyberknightGx	10
 19	og2rp2022	8
-19	Aian_Kaiza	2
 23	ZenstuTbolt c84b	74
