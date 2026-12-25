@@ -44,10 +44,10 @@
 4	Vetrixgameing	387
 4	Ultimate Gundam	324
 4	Agent Chn	238
+4	Leo Nekozuki	222
 4	MimicHalo	210
 4	Deimοs	205
 4	S1GN4L_L0ST	205
-4	Demos1129	149
 5	Plusheen	2007
 5	Weeping Willow	1338
 5	Vetrixgameing	1183
@@ -59,6 +59,7 @@
 5	¥Spɛctral~Nøva¥	250
 5	ZygardeEXE	219
 7	ZeZeZeztzWonder	100
+7	DigiZ	99
 7	Deadshot375 f8a2	70
 7	《Aᴍᴇᴛʜʏsᴛ》	69
 7	flashistired	61
