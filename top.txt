@@ -59,6 +59,7 @@
 5	perplexingstar	385
 5	¥Spɛctral~Nøva¥	250
 5	ZygardeEXE	219
+7	Aian_Kaiza	115
 7	og2rp2022	104
 7	ZeZeZeztzWonder	100
 7	DigiZ	99
@@ -67,7 +68,6 @@
 7	《Aᴍᴇᴛʜʏsᴛ》	69
 7	flashistired	61
 7	FormlessLillies	53
-7	Aian_Kaiza	31
 7	༒Black_Banshee༒	26
 10	og2rp2022	119
 12	og2rp2022	28
@@ -89,10 +89,10 @@
 19	ZeZeZeztzWonder	112
 19	FormlessLillies	47
 19	Artorikus	37
+19	Aian_Kaiza	30
 19	flashistired	27
-19	Aian_Kaiza	21
+19	CyberknightGx	20
 19	Ultima246	18
 19	ProtoKiri	16
-19	CyberknightGx	10
 19	og2rp2022	8
 23	ZenstuTbolt c84b	74
