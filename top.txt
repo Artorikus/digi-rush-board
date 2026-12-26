@@ -89,6 +89,7 @@
 16	Fҽιxιασ	35
 16	ZenstuTbolt c84b	29
 17	ZenstuTbolt c84b	106
+19	og2rp2022	125
 19	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	119
 19	ZeZeZeztzWonder	112
 19	Aian_Kaiza	55
@@ -98,7 +99,6 @@
 19	Parisphillips2000 b424	26
 19	CyberknightGx	20
 19	Ultima246	18
-19	ProtoKiri	16
 22	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	46
 22	Aian_Kaiza	38
 23	ZenstuTbolt c84b	74
