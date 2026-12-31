@@ -76,6 +76,7 @@
 10	og2rp2022	119
 10	MimicHalo	115
 10	Shadocat	58
+10	Silverthepenuinempero 9579	30
 12	og2rp2022	28
 12	QueenCam21	27
 12	SimonNCarbuncle	4
@@ -110,5 +111,6 @@
 22	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	46
 22	Aian_Kaiza	38
 22	Silverthepenuinempero 9579	35
+22	Shadocat	29
 23	ZenstuTbolt c84b	74
 x	[1] Local Player
