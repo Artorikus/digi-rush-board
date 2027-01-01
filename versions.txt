@@ -1,2 +1,2 @@
-digi-colosseum pc 2.0
-digi-colosseum android 2.0
+digi-colosseum pc 2.0.1
+digi-colosseum android 2.0.1
