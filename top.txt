@@ -30,6 +30,6 @@
 24	Animegal32 6978	22
 24	HomelyBorrower9	19
 24	SelicBlacklorne	18
-24	AkumaTheDragon	12
+24	Ruby Storm	14
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
