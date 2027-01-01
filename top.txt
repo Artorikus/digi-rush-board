@@ -7,7 +7,9 @@
 4	M3TRIX_S0UTH	152
 6	りかるど。	2
 7	M3TRIX_S0UTH	77
+13	shadowfox159D	65
 13	Carnage876	40
 13	M3TRIX_S0UTH	27
+13	Moro Khaelythar	23
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
