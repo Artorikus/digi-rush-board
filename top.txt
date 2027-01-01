@@ -27,8 +27,8 @@
 24	DigiZ	56
 24	アイラ0003	36
 24	HomelyBorrower9	19
+24	SelicBlacklorne	18
 24	AkumaTheDragon	12
 24	20Godzilla03 05cf	10
-24	sorakazehuuta	6
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
