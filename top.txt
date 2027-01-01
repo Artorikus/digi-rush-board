@@ -21,6 +21,8 @@
 19	てる坊主_411	16
 24	ORT Storm	60
 24	アイラ0003	36
+24	HaruTHWolf	18
 24	sorakazehuuta	6
+24	HomelyBorrower9	6
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
