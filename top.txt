@@ -22,11 +22,12 @@
 24	ORT Storm	60
 24	Sonicsbrother 4976	60
 24	HaruTHWolf	60
-24	ERR0R404FNAF	40
+24	ERR0R404FNAF	60
 24	アイラ0003	36
 24	HomelyBorrower9	19
 24	20Godzilla03 05cf	10
 24	sorakazehuuta	6
+24	AkumaTheDragon	6
 24	Handle_Ghost	4
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
