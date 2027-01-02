@@ -35,6 +35,6 @@
 24	SPRINGTRAPzeYT	60
 24	DigiZ	56
 24	アイラ0003	36
-24	༒~Ivythestar3~༒	30
+24	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	32
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
