@@ -27,6 +27,7 @@
 19	てる坊主_411	16
 19	༒~Ivythestar3~༒	8
 24	M3TRIX_S0UTH	120
+24	GojiX2	62
 24	ORT Storm	60
 24	Sonicsbrother 4976	60
 24	HaruTHWolf	60
@@ -35,6 +36,5 @@
 24	SPRINGTRAPzeYT	60
 24	Cнøp тöр	60
 24	DragonFang17	60
-24	DigiZ	56
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
