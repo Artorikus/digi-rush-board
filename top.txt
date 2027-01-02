@@ -33,8 +33,8 @@
 24	ERR0R404FNAF	60
 24	IlhamTheArtist	60
 24	SPRINGTRAPzeYT	60
+24	Cнøp тöр	60
 24	DigiZ	56
-24	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	47
-24	Cнøp тöр	46
+24	DragonFang17	52
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
