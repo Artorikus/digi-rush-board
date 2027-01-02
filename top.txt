@@ -32,12 +32,12 @@
 24	M3TRIX_S0UTH	120
 24	GojiX2	90
 24	ShadRouge	70
+24	༒~Ivythestar3~༒	62
 24	ORT Storm	60
 24	Sonicsbrother 4976	60
 24	HaruTHWolf	60
 24	ERR0R404FNAF	60
 24	IlhamTheArtist	60
 24	SPRINGTRAPzeYT	60
-24	Cнøp тöр	60
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
