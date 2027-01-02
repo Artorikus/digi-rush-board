@@ -22,15 +22,16 @@
 19	ERR0R404FNAF	34
 19	アイラ0003	18
 19	てる坊主_411	16
-24	M3TRIX_S0UTH	90
+19	༒~Ivythestar3~༒	8
+24	M3TRIX_S0UTH	120
 24	ORT Storm	60
 24	Sonicsbrother 4976	60
 24	HaruTHWolf	60
 24	ERR0R404FNAF	60
 24	DigiZ	56
 24	アイラ0003	36
+24	༒~Ivythestar3~༒	30
 24	Animegal32 6978	22
-24	༒~Ivythestar3~༒	20
 24	HomelyBorrower9	19
 c	24323	爪ㄩ丂卄ㄩ尺ㄩ爪ㄩ	152
 x	[1] Local Player
